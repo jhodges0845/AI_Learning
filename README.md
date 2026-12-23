@@ -8,43 +8,22 @@ Rather than treating machine learning as a collection of isolated notebooks, thi
 
 ## Current Focus
 
-The most complete implementation today is a reusable **linear regression workflow** that covers the full model lifecycle:
+The supervised learning foundations include reusable models and hands-on notebooks.
+Each new lesson uses seeded data, a reproducible experiment, evaluation metrics,
+and visualizations.
 
-- Generate synthetic training data
-- Split data into training and test sets
-- Train a regression model
-- Evaluate predictions
-- Report R², MSE, and RMSE metrics
-- Visualize the fitted model
-- Validate model behavior with automated tests
-
-The root `main.py` provides a runnable demonstration of that workflow.
+| Lesson | Notebook | Implementation |
+| --- | --- | --- |
+| Linear regression | [01 — Linear regression](notebooks/01_linear_regression.ipynb) | [Python module](supervised/regression/linear_regression.py) |
+| Polynomial regression | [02 — Polynomial regression](notebooks/02_polynomial_regression.ipynb) | [Python module](supervised/regression/polynomial_regression.py) |
+| Logistic regression | [03 — Logistic regression](notebooks/03_logistic_regression.ipynb) | [Python module](supervised/classification/logistic_regression.py) |
+| Decision trees | [04 — Decision trees](notebooks/04_decision_trees.ipynb) | [Python module](supervised/classification/decision_tree.py) |
 
 ## Learning Roadmap
 
-The repository is organized to grow through several areas of machine learning.
-
-### Supervised Learning
-
-**Regression**
-- ✅ Linear regression
-- ⏳ Polynomial regression
-
-**Classification**
-- ⏳ Logistic regression
-- ⏳ Decision trees
-
-### Unsupervised Learning
-
-Planned experiments and implementations for clustering, dimensionality reduction, and related techniques.
-
-### Neural Networks
-
-A dedicated area for progressing from traditional machine-learning algorithms into neural-network concepts and frameworks.
-
-### Notebooks
-
-Jupyter notebooks are used for experimentation, visualization, and deeper exploration alongside the reusable Python modules.
+See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
+unsupervised learning, neural-network foundations, CNNs, recurrent networks,
+autoencoders, transformers, generative models, multimodal AI and reinforcement learning.
 
 ## Project Structure
 
@@ -57,13 +36,17 @@ AI_Learning/
 │   │   ├── linear_regression.py
 │   │   └── polynomial_regression.py
 │   └── classification/
+│       ├── base.py
 │       ├── logistic_regression.py
 │       └── decision_tree.py
 ├── tests/
-│   └── test_linear_regression.py
+│   ├── test_linear_regression.py
+│   └── test_supervised_models.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/
+├── scripts/check_notebooks.py
+├── ROADMAP.md
 ├── utils/
 ├── requirements.txt
 └── README.md
@@ -131,13 +114,15 @@ source venv/Scripts/activate
 ### 3. Install dependencies
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements-core.txt
+# Optional: install jupyterlab for the interactive notebook interface
+python -m pip install jupyterlab
 ```
 
 ### 4. Run the tests
 
 ```bash
-pytest -q
+python -m pytest -q
 ```
 
 ### 5. Run the current demo
@@ -152,7 +137,13 @@ The demo trains and evaluates the current linear regression implementation and d
 
 The repository includes a GitHub Actions workflow that runs the test suite on pushes and pull requests to `main`. This keeps the learning project grounded in the same repeatable validation practices used in production software development.
 
-The current tests cover data generation, reproducibility, train/test splitting, training state, prediction behavior, evaluation metrics, coefficients, and expected failures when an untrained model is used.
+Tests cover data generation, reproducibility, splitting, training state, prediction behavior, metrics, coefficients, probability normalization, scaling without leakage, and tree depth. CI also executes every notebook in a fresh kernel. Run the same notebook check locally with:
+
+```bash
+python scripts/check_notebooks.py
+```
+
+The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for the current notebooks and tests.
 
 ## Jupyter Setup
 
@@ -172,10 +163,8 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Add logistic regression
-- Complete polynomial regression
-- Add decision-tree classification
-- Expand model evaluation examples
-- Add unsupervised-learning experiments
-- Begin neural-network implementations
-- Expand automated tests as new models are added
+- Expand model evaluation with cross-validation, thresholds and imbalanced data.
+- Add regularized regression and additional classifiers.
+- Introduce clustering and PCA before moving into neural-network implementations.
+
+See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
