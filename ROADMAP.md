@@ -1,0 +1,85 @@
+# AI Learning Lab roadmap
+
+This is a learning sequence, not a strict historical timeline. Classical methods
+remain useful, and many neural architectures developed in parallel. Each topic
+should explain the idea, demonstrate it in code, measure what works, and show
+where it breaks.
+
+## Stage 1 — Foundations and supervised learning
+
+- [x] Linear regression: least squares, coefficients, error and R².
+- [x] Polynomial regression: feature expansion and model complexity.
+- [x] Logistic regression: sigmoid, probabilities, regularization and classification metrics.
+- [x] Decision trees: impurity, nonlinear decision boundaries and depth.
+- [ ] Evaluation: cross-validation, leakage, imbalance, thresholds and calibration.
+- [ ] Regularized regression: ridge, lasso and elastic net.
+- [ ] k-nearest neighbors, naive Bayes, and support vector machines.
+- [ ] Ensembles: bagging, random forests and gradient boosting.
+
+## Stage 2 — Unsupervised learning and representations
+
+- [ ] k-means: assignment, centroid updates, initialization and silhouette score.
+- [ ] Hierarchical clustering and DBSCAN: density and cluster shape.
+- [ ] PCA: variance, eigenvectors, projection and reconstruction error.
+- [ ] Anomaly detection: isolation forests and reconstruction-based methods.
+
+## Stage 3 — Neural-network foundations
+
+- [ ] Perceptron and linear decision boundaries.
+- [ ] Multilayer perceptron: activation functions and nonlinear approximation.
+- [ ] Backpropagation: chain rule, numerical gradient checks and gradient descent.
+- [ ] Optimizers: SGD, momentum, Adam; visualize optimization trajectories.
+- [ ] Regularization, initialization, normalization and learning curves.
+- [ ] Reimplement a small MLP with an automatic differentiation framework and
+  compare with the NumPy implementation.
+
+## Stage 4 — Specialized architectures
+
+- [ ] CNNs: convolution, pooling, receptive fields and image classification.
+- [ ] Residual networks: skip connections and gradient flow.
+- [ ] RNNs: recurrence, sequence prediction and vanishing gradients.
+- [ ] LSTM and GRU: gating and longer-range dependencies.
+- [ ] Autoencoders: bottlenecks, denoising and latent representations.
+- [ ] Graph neural networks: message passing on a small graph.
+
+## Stage 5 — Attention and language models
+
+- [ ] Embeddings and tokenization: representation, similarity and subwords.
+- [ ] Attention: queries, keys, values, masking and scaled dot products.
+- [ ] Transformers: multi-head attention, position, residuals and normalization.
+- [ ] Encoder and decoder objectives; next-token prediction with a tiny corpus.
+- [ ] Generation: sampling, temperature, top-k and top-p; measure output behavior.
+- [ ] Fine-tuning, parameter-efficient adaptation and retrieval-augmented generation
+  using small local models or toy examples; distinguish training from retrieval.
+
+## Stage 6 — Generative and multimodal learning
+
+- [ ] Variational autoencoders: latent distributions, KL divergence and sampling.
+- [ ] GANs: generator/discriminator objectives, instability and mode collapse.
+- [ ] Diffusion: forward noise, reverse denoising and simple sampling.
+- [ ] Audio: spectrograms, embeddings and a small audio classification experiment.
+- [ ] Vision-language and contrastive learning: shared representation spaces.
+- [ ] 3D: point-cloud/mesh representations, simple geometric learning experiments.
+
+## Stage 7 — Sequential decisions and practical ML
+
+- [ ] Reinforcement learning: policies, rewards, value functions and Q-learning.
+- [ ] Policy gradients and exploration in a toy environment.
+- [ ] Deployment and monitoring: model serialization, drift, failure modes and
+  reproducible evaluation.
+
+## Definition of a completed lesson
+
+1. A focused notebook with theory, limitations, runnable examples, plots or
+   relevant diagnostics, and an exercise.
+2. A reusable Python module when there is behavior to reuse. Explain core
+   mechanics with small NumPy examples when useful, then compare against a
+   library implementation. Avoid duplicating library internals by default.
+3. A reproducible experiment: fixed seeds where supported, clear data provenance,
+   training/validation/test separation when applicable, and meaningful metrics.
+4. Tests of behavior and known edge cases, plus a successful clean notebook run.
+5. README and roadmap updates. Only mark a lesson complete after verification.
+
+Keep core lessons CPU-friendly and self-contained. Use synthetic or bundled data
+first; document licensing and optional downloads. Never require paid APIs,
+credentials, private data, or large model weights for the core learning path.
