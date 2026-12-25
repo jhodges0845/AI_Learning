@@ -166,7 +166,6 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Expand model evaluation with cross-validation, thresholds and imbalanced data.
 - Add regularized regression and additional classifiers.
 - Introduce clustering and PCA before moving into neural-network implementations.
 
