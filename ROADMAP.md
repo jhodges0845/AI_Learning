@@ -12,7 +12,7 @@ where it breaks.
 - [x] Logistic regression: sigmoid, probabilities, regularization and classification metrics.
 - [x] Decision trees: impurity, nonlinear decision boundaries and depth.
 - [x] Evaluation: cross-validation, leakage, imbalance, thresholds and calibration.
-- [ ] Regularized regression: ridge, lasso and elastic net.
+- [x] Regularized regression: ridge, lasso and elastic net.
 - [ ] k-nearest neighbors, naive Bayes, and support vector machines.
 - [ ] Ensembles: bagging, random forests and gradient boosting.
 
