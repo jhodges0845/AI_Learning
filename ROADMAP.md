@@ -11,7 +11,7 @@ where it breaks.
 - [x] Polynomial regression: feature expansion and model complexity.
 - [x] Logistic regression: sigmoid, probabilities, regularization and classification metrics.
 - [x] Decision trees: impurity, nonlinear decision boundaries and depth.
-- [ ] Evaluation: cross-validation, leakage, imbalance, thresholds and calibration.
+- [x] Evaluation: cross-validation, leakage, imbalance, thresholds and calibration.
 - [ ] Regularized regression: ridge, lasso and elastic net.
 - [ ] k-nearest neighbors, naive Bayes, and support vector machines.
 - [ ] Ensembles: bagging, random forests and gradient boosting.
