@@ -32,6 +32,7 @@ and visualizations.
 | Perceptron | [16 — Perceptron](notebooks/16_perceptron.ipynb) | [Python module](neural_networks/perceptron.py) |
 | Multilayer perceptrons and activations | [17 — MLP and activations](notebooks/17_mlp_activations.ipynb) | [Python module](neural_networks/mlp.py) |
 | Backpropagation | [18 — Backpropagation](notebooks/18_backpropagation.ipynb) | [Python module](neural_networks/backprop.py) |
+| Optimizers: SGD, momentum and Adam | [19 — Optimizers](notebooks/19_optimizers.ipynb) | [Python module](neural_networks/optimizers.py) |
 
 ## Learning Roadmap
 
@@ -75,7 +76,8 @@ AI_Learning/
 │   ├── test_anomaly_detection.py
 │   ├── test_perceptron.py
 │   ├── test_mlp.py
-│   └── test_backprop.py
+│   ├── test_backprop.py
+│   └── test_optimizers.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -84,7 +86,8 @@ AI_Learning/
 ├── neural_networks/
 │   ├── perceptron.py
 │   ├── mlp.py
-│   └── backprop.py
+│   ├── backprop.py
+│   └── optimizers.py
 ├── notebooks/
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md
