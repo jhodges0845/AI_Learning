@@ -16,7 +16,8 @@ where it breaks.
 - [x] k-nearest neighbors: distance, scaling, neighborhood size and voting.
 - [x] Naive Bayes: priors, Gaussian likelihoods, smoothing and conditional independence.
 - [x] Support vector machines: margins, support vectors, kernels and scaling.
-- [ ] Ensembles: bagging, random forests and gradient boosting.
+- [x] Ensembles: bagging and random forests, out-of-bag estimates and permutation importance.
+- [ ] Ensembles: gradient boosting.
 
 ## Stage 2 — Unsupervised learning and representations
 
