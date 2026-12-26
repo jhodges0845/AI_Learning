@@ -70,8 +70,10 @@ where it breaks.
 
 - [x] Reinforcement learning: policies, rewards, value functions and Q-learning.
 - [x] Policy gradients and exploration in a toy environment.
-- [ ] Deployment and monitoring: model serialization, drift, failure modes and
+- [x] Deployment and monitoring: model serialization, drift, failure modes and
   reproducible evaluation.
+
+All seven original stages are complete. Further independent benchmarks, robustness and deeper experiments may extend this sequence; completion does not imply production readiness.
 
 ## Definition of a completed lesson
 

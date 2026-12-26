@@ -57,10 +57,11 @@ and visualizations.
 | 3D geometric learning | [41 — Meshes and point clouds](notebooks/41_geometry3d.ipynb) | [Python module](neural_networks/geometry3d.py) |
 | Reinforcement learning and Q-learning | [42 — Grid MDP and Q-learning](notebooks/42_q_learning.ipynb) | [Python module](reinforcement_learning/q_learning.py) |
 | Policy gradients and exploration | [43 — REINFORCE](notebooks/43_policy_gradient.ipynb) | [Python module](reinforcement_learning/policy_gradient.py) |
+| Offline deployment and monitoring | [44 — Packaging and monitoring](notebooks/44_deployment_monitoring.ipynb) | [Python module](practical_ml/deployment.py) |
 
 ## Learning Roadmap
 
-Stages 1–6 are completed, including a trained tiny causal language model and a transparent local retrieval-augmented evidence pipeline. No production-scale model is claimed. See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
+Stages 1–7 of the original roadmap are completed, including a trained tiny causal language model and a transparent local retrieval-augmented evidence pipeline. No production-scale model is claimed. See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
 unsupervised learning, neural-network foundations, CNNs, recurrent networks,
 autoencoders, transformers, generative models, multimodal AI and reinforcement learning.
 
@@ -153,6 +154,8 @@ AI_Learning/
 ├── reinforcement_learning/
 │   ├── q_learning.py
 │   └── policy_gradient.py
+├── practical_ml/
+│   └── deployment.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -288,7 +291,6 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Explore value-based and policy-based reinforcement learning.
-- Continue into practical deployment, monitoring and reproducible evaluation.
+The original roadmap is complete. Possible future extensions (not started): more challenging independent benchmarks, statistical robustness and calibration, deeper implementation experiments within explicit resource limits, or authorized deployment integration.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
