@@ -34,6 +34,7 @@ and visualizations.
 | Backpropagation | [18 — Backpropagation](notebooks/18_backpropagation.ipynb) | [Python module](neural_networks/backprop.py) |
 | Optimizers: SGD, momentum and Adam | [19 — Optimizers](notebooks/19_optimizers.ipynb) | [Python module](neural_networks/optimizers.py) |
 | Regularization, initialization and normalization | [20 — Stable neural training](notebooks/20_regularization_initialization.ipynb) | [Python module](neural_networks/regularization.py) |
+| Automatic differentiation (optional) | [21 — Autograd comparison](notebooks/optional/21_autodiff.ipynb) | [Python module](neural_networks/autodiff_mlp.py) |
 
 ## Learning Roadmap
 
@@ -90,8 +91,11 @@ AI_Learning/
 │   ├── mlp.py
 │   ├── backprop.py
 │   ├── optimizers.py
-│   └── regularization.py
+│   ├── regularization.py
+│   └── autodiff_mlp.py
+├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
+│   └── optional/                 # opt-in dependency notebooks
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md
 ├── utils/
@@ -191,7 +195,20 @@ Tests cover data generation, reproducibility, splitting, training state, predict
 python scripts/check_notebooks.py
 ```
 
-The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for the current notebooks and tests.
+The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
+
+### Optional lesson 21: HIPS Autograd
+
+After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
+
+```bash
+python -m pip install --no-deps --only-binary=:all: --require-hashes -r requirements-autodiff.txt
+python -m pip check
+python -m pytest -q tests_autodiff
+python scripts/check_notebooks.py --autodiff
+```
+
+The separate bounded CI job always executes these tests and the optional notebook on CPU. The default notebook command runs the core notebooks and prints the optional command; it does not silently skip a required framework test.
 
 ## Jupyter Setup
 
