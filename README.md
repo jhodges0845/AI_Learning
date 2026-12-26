@@ -26,6 +26,7 @@ and visualizations.
 | Bagging and random forests | [10 — Bagging and random forests](notebooks/10_bagging_random_forests.ipynb) | [Python module](supervised/classification/random_forest.py) |
 | Gradient boosting | [11 — Gradient boosting](notebooks/11_gradient_boosting.ipynb) | [Python module](supervised/classification/gradient_boosting.py) |
 | K-means clustering | [12 — K-means](notebooks/12_kmeans.ipynb) | [Python module](unsupervised/kmeans.py) |
+| Hierarchical clustering and DBSCAN | [13 — Hierarchical and density clustering](notebooks/13_hierarchical_dbscan.ipynb) | [Python module](unsupervised/hierarchical_density.py) |
 
 ## Learning Roadmap
 
@@ -63,9 +64,11 @@ AI_Learning/
 │   ├── test_support_vector_machine.py
 │   ├── test_random_forest.py
 │   ├── test_gradient_boosting.py
-│   └── test_kmeans.py
+│   ├── test_kmeans.py
+│   └── test_hierarchical_density.py
 ├── unsupervised/
-│   └── kmeans.py
+│   ├── kmeans.py
+│   └── hierarchical_density.py
 ├── neural_networks/
 ├── notebooks/
 ├── scripts/check_notebooks.py
