@@ -2,7 +2,8 @@ name: Python Tests
 
 on:
   push:
-    branches: [main]
+    # Learning branches may be stacked on pending lessons; verify them too.
+    branches: [main, 'learning/**']
   pull_request:
     branches: [main]
 

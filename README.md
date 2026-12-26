@@ -19,6 +19,7 @@ and visualizations.
 | Logistic regression | [03 — Logistic regression](notebooks/03_logistic_regression.ipynb) | [Python module](supervised/classification/logistic_regression.py) |
 | Decision trees | [04 — Decision trees](notebooks/04_decision_trees.ipynb) | [Python module](supervised/classification/decision_tree.py) |
 | Model evaluation | [05 — Model evaluation](notebooks/05_model_evaluation.ipynb) | [Python module](utils/evaluation.py) |
+| Regularized regression | [06 — Regularized regression](notebooks/06_regularized_regression.ipynb) | [Python module](supervised/regression/regularized_regression.py) |
 
 ## Learning Roadmap
 
@@ -35,7 +36,8 @@ AI_Learning/
 ├── supervised/
 │   ├── regression/
 │   │   ├── linear_regression.py
-│   │   └── polynomial_regression.py
+│   │   ├── polynomial_regression.py
+│   │   └── regularized_regression.py
 │   └── classification/
 │       ├── base.py
 │       ├── logistic_regression.py
@@ -43,7 +45,8 @@ AI_Learning/
 ├── tests/
 │   ├── test_linear_regression.py
 │   ├── test_supervised_models.py
-│   └── test_evaluation.py
+│   ├── test_evaluation.py
+│   └── test_regularized_regression.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/
@@ -138,9 +141,9 @@ The demo trains and evaluates the current linear regression implementation and d
 
 ## Automated Validation
 
-The repository includes a GitHub Actions workflow that runs the test suite on pushes and pull requests to `main`. This keeps the learning project grounded in the same repeatable validation practices used in production software development.
+The repository includes a GitHub Actions workflow that runs the test suite on pushes to `main` and `learning/**` branches, and on pull requests to `main`. This keeps the learning project grounded in the same repeatable validation practices used in production software development.
 
-Tests cover data generation, reproducibility, splitting, training state, prediction behavior, metrics, coefficients, probability normalization, scaling without leakage, tree depth, out-of-fold predictions, and binary metrics. CI also executes every notebook in a fresh kernel. Run the same notebook check locally with:
+Tests cover data generation, reproducibility, splitting, training state, prediction behavior, metrics, coefficients, probability normalization, scaling without leakage, tree depth, out-of-fold predictions, binary metrics, ridge closed-form agreement, coefficient shrinkage, and sparsity. CI also executes every notebook in a fresh kernel. Run the same notebook check locally with:
 
 ```bash
 python scripts/check_notebooks.py
@@ -166,7 +169,8 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Add regularized regression and additional classifiers.
+- Add nearest neighbors, naive Bayes and support vector machines.
+- Explore ensembles and gradient boosting.
 - Introduce clustering and PCA before moving into neural-network implementations.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
