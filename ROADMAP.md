@@ -39,7 +39,7 @@ where it breaks.
 ## Stage 4 — Specialized architectures
 
 - [x] CNNs: convolution, pooling, receptive fields and image classification.
-- [ ] Residual networks: skip connections and gradient flow.
+- [x] Residual networks: skip connections and gradient flow.
 - [ ] RNNs: recurrence, sequence prediction and vanishing gradients.
 - [ ] LSTM and GRU: gating and longer-range dependencies.
 - [ ] Autoencoders: bottlenecks, denoising and latent representations.
