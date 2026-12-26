@@ -30,6 +30,7 @@ and visualizations.
 | Principal component analysis | [14 — PCA](notebooks/14_pca.ipynb) | [Python module](unsupervised/pca.py) |
 | Anomaly detection | [15 — Anomaly detection](notebooks/15_anomaly_detection.ipynb) | [Python module](unsupervised/anomaly_detection.py) |
 | Perceptron | [16 — Perceptron](notebooks/16_perceptron.ipynb) | [Python module](neural_networks/perceptron.py) |
+| Multilayer perceptrons and activations | [17 — MLP and activations](notebooks/17_mlp_activations.ipynb) | [Python module](neural_networks/mlp.py) |
 
 ## Learning Roadmap
 
@@ -71,14 +72,16 @@ AI_Learning/
 │   ├── test_hierarchical_density.py
 │   ├── test_pca.py
 │   ├── test_anomaly_detection.py
-│   └── test_perceptron.py
+│   ├── test_perceptron.py
+│   └── test_mlp.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
 │   ├── pca.py
 │   └── anomaly_detection.py
 ├── neural_networks/
-│   └── perceptron.py
+│   ├── perceptron.py
+│   └── mlp.py
 ├── notebooks/
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md
