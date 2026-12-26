@@ -38,6 +38,7 @@ and visualizations.
 | Convolutional neural networks | [22 — CNNs](notebooks/22_convolutional_networks.ipynb) | [Python module](neural_networks/cnn.py) |
 | Residual networks | [23 — Residual networks](notebooks/23_residual_networks.ipynb) | [Python module](neural_networks/residual.py) |
 | Recurrent neural networks | [24 — RNNs and BPTT](notebooks/24_recurrent_networks.ipynb) | [Python module](neural_networks/rnn.py) |
+| LSTM and GRU (optional) | [25 — Gated recurrence](notebooks/optional/25_gated_recurrent_networks.ipynb) | [Python module](neural_networks/gated_rnn.py) |
 
 ## Learning Roadmap
 
@@ -101,7 +102,8 @@ AI_Learning/
 │   ├── autodiff_mlp.py
 │   ├── cnn.py
 │   ├── residual.py
-│   └── rnn.py
+│   ├── rnn.py
+│   └── gated_rnn.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -206,7 +208,7 @@ python scripts/check_notebooks.py
 
 The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
 
-### Optional lesson 21: HIPS Autograd
+### Optional framework lessons 21 and 25: HIPS Autograd
 
 After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
 
@@ -217,7 +219,7 @@ python -m pytest -q tests_autodiff
 python scripts/check_notebooks.py --autodiff
 ```
 
-The separate bounded CI job always executes these tests and the optional notebook on CPU. The default notebook command runs the core notebooks and prints the optional command; it does not silently skip a required framework test.
+The separate bounded CI job always executes these tests and all optional notebooks on CPU. The default notebook command runs the core notebooks and prints the optional command; it does not silently skip a required framework test.
 
 ## Jupyter Setup
 
