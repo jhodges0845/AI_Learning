@@ -48,6 +48,7 @@ and visualizations.
 | Autoregressive generation (optional) | [32 — Sampling and generation](notebooks/optional/32_generation.ipynb) | [Python module](language_models/generation.py) |
 | Fine-tuning and PEFT (optional) | [33 — Adapt a tiny LM](notebooks/optional/33_finetuning_peft.ipynb) | [Python module](language_models/adaptation.py) |
 | Retrieval-augmented generation | [34 — RAG evidence pipeline](notebooks/34_retrieval_augmented_generation.ipynb) | [Python module](language_models/retrieval.py) |
+| Controlled conditional accuracy (optional) | [35 — Compositional commands](notebooks/optional/35_conditional_accuracy.ipynb) | [Python module](language_models/compositional.py) |
 
 ## Learning Roadmap
 
@@ -239,7 +240,7 @@ python scripts/check_notebooks.py
 
 The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
 
-### Optional framework lessons 21, 25, 31, 32 and 33: HIPS Autograd
+### Optional framework lessons 21, 25, 31, 32, 33 and 35: HIPS Autograd
 
 After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
 
@@ -270,8 +271,8 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Add nearest neighbors, naive Bayes and support vector machines.
-- Explore ensembles and gradient boosting.
-- Introduce clustering and PCA before moving into neural-network implementations.
+- Explore variational autoencoders, GANs and diffusion.
+- Extend to audio, vision-language and 3D experiments.
+- Continue into reinforcement learning and practical deployment.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
