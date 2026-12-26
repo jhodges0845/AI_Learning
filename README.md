@@ -56,6 +56,7 @@ and visualizations.
 | Vision-language contrastive learning (optional) | [40 — Vision-language](notebooks/optional/40_vision_language.ipynb) | [Python module](neural_networks/vision_language.py) |
 | 3D geometric learning | [41 — Meshes and point clouds](notebooks/41_geometry3d.ipynb) | [Python module](neural_networks/geometry3d.py) |
 | Reinforcement learning and Q-learning | [42 — Grid MDP and Q-learning](notebooks/42_q_learning.ipynb) | [Python module](reinforcement_learning/q_learning.py) |
+| Policy gradients and exploration | [43 — REINFORCE](notebooks/43_policy_gradient.ipynb) | [Python module](reinforcement_learning/policy_gradient.py) |
 
 ## Learning Roadmap
 
@@ -150,7 +151,8 @@ AI_Learning/
 │   ├── adaptation.py
 │   └── retrieval.py
 ├── reinforcement_learning/
-│   └── q_learning.py
+│   ├── q_learning.py
+│   └── policy_gradient.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
