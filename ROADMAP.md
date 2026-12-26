@@ -41,7 +41,7 @@ where it breaks.
 - [x] CNNs: convolution, pooling, receptive fields and image classification.
 - [x] Residual networks: skip connections and gradient flow.
 - [x] RNNs: recurrence, sequence prediction and vanishing gradients.
-- [ ] LSTM and GRU: gating and longer-range dependencies.
+- [x] LSTM and GRU: gating and longer-range dependencies.
 - [ ] Autoencoders: bottlenecks, denoising and latent representations.
 - [ ] Graph neural networks: message passing on a small graph.
 
