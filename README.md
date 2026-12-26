@@ -8,7 +8,7 @@ Rather than treating machine learning as a collection of isolated notebooks, thi
 
 ## Current Focus
 
-The supervised learning foundations include reusable models and hands-on notebooks.
+The supervised foundations and unsupervised learning lessons include reusable models and hands-on notebooks.
 Each new lesson uses seeded data, a reproducible experiment, evaluation metrics,
 and visualizations.
 
@@ -25,6 +25,7 @@ and visualizations.
 | Support vector machines | [09 — Support vector machines](notebooks/09_support_vector_machines.ipynb) | [Python module](supervised/classification/support_vector_machine.py) |
 | Bagging and random forests | [10 — Bagging and random forests](notebooks/10_bagging_random_forests.ipynb) | [Python module](supervised/classification/random_forest.py) |
 | Gradient boosting | [11 — Gradient boosting](notebooks/11_gradient_boosting.ipynb) | [Python module](supervised/classification/gradient_boosting.py) |
+| K-means clustering | [12 — K-means](notebooks/12_kmeans.ipynb) | [Python module](unsupervised/kmeans.py) |
 
 ## Learning Roadmap
 
@@ -61,8 +62,10 @@ AI_Learning/
 │   ├── test_naive_bayes.py
 │   ├── test_support_vector_machine.py
 │   ├── test_random_forest.py
-│   └── test_gradient_boosting.py
+│   ├── test_gradient_boosting.py
+│   └── test_kmeans.py
 ├── unsupervised/
+│   └── kmeans.py
 ├── neural_networks/
 ├── notebooks/
 ├── scripts/check_notebooks.py
