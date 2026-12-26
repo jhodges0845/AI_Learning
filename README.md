@@ -20,6 +20,7 @@ and visualizations.
 | Decision trees | [04 — Decision trees](notebooks/04_decision_trees.ipynb) | [Python module](supervised/classification/decision_tree.py) |
 | Model evaluation | [05 — Model evaluation](notebooks/05_model_evaluation.ipynb) | [Python module](utils/evaluation.py) |
 | Regularized regression | [06 — Regularized regression](notebooks/06_regularized_regression.ipynb) | [Python module](supervised/regression/regularized_regression.py) |
+| k-nearest neighbors | [07 — Nearest neighbors](notebooks/07_nearest_neighbors.ipynb) | [Python module](supervised/classification/nearest_neighbors.py) |
 
 ## Learning Roadmap
 
@@ -41,12 +42,14 @@ AI_Learning/
 │   └── classification/
 │       ├── base.py
 │       ├── logistic_regression.py
-│       └── decision_tree.py
+│       ├── decision_tree.py
+│       └── nearest_neighbors.py
 ├── tests/
 │   ├── test_linear_regression.py
 │   ├── test_supervised_models.py
 │   ├── test_evaluation.py
-│   └── test_regularized_regression.py
+│   ├── test_regularized_regression.py
+│   └── test_nearest_neighbors.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/

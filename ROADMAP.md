@@ -13,7 +13,8 @@ where it breaks.
 - [x] Decision trees: impurity, nonlinear decision boundaries and depth.
 - [x] Evaluation: cross-validation, leakage, imbalance, thresholds and calibration.
 - [x] Regularized regression: ridge, lasso and elastic net.
-- [ ] k-nearest neighbors, naive Bayes, and support vector machines.
+- [x] k-nearest neighbors: distance, scaling, neighborhood size and voting.
+- [ ] Naive Bayes and support vector machines.
 - [ ] Ensembles: bagging, random forests and gradient boosting.
 
 ## Stage 2 — Unsupervised learning and representations
