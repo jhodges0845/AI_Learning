@@ -41,6 +41,7 @@ and visualizations.
 | LSTM and GRU (optional) | [25 — Gated recurrence](notebooks/optional/25_gated_recurrent_networks.ipynb) | [Python module](neural_networks/gated_rnn.py) |
 | Autoencoders | [26 — Autoencoders and denoising](notebooks/26_autoencoders.ipynb) | [Python module](neural_networks/autoencoder.py) |
 | Graph neural networks | [27 — Graph neural networks](notebooks/27_graph_networks.ipynb) | [Python module](neural_networks/gnn.py) |
+| Tokenization and embeddings | [28 — Tokens and embeddings](notebooks/28_tokenization_embeddings.ipynb) | [Tokenizer](language_models/tokenizer.py), [Embeddings](language_models/embeddings.py) |
 
 ## Learning Roadmap
 
@@ -91,7 +92,8 @@ AI_Learning/
 │   ├── test_residual.py
 │   ├── test_rnn.py
 │   ├── test_autoencoder.py
-│   └── test_gnn.py
+│   ├── test_gnn.py
+│   └── test_language_tokens.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -110,6 +112,9 @@ AI_Learning/
 │   ├── gated_rnn.py
 │   ├── autoencoder.py
 │   └── gnn.py
+├── language_models/
+│   ├── tokenizer.py
+│   └── embeddings.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
