@@ -54,10 +54,11 @@ and visualizations.
 | Denoising diffusion (optional) | [38 — Diffusion](notebooks/optional/38_diffusion.ipynb) | [Python module](neural_networks/diffusion.py) |
 | Audio features and classification | [39 — Audio features](notebooks/39_audio_features.ipynb) | [Python module](neural_networks/audio_features.py) |
 | Vision-language contrastive learning (optional) | [40 — Vision-language](notebooks/optional/40_vision_language.ipynb) | [Python module](neural_networks/vision_language.py) |
+| 3D geometric learning | [41 — Meshes and point clouds](notebooks/41_geometry3d.ipynb) | [Python module](neural_networks/geometry3d.py) |
 
 ## Learning Roadmap
 
-Stages 1–5 are completed, including a trained tiny causal language model and a transparent local retrieval-augmented evidence pipeline. No production-scale model is claimed. See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
+Stages 1–6 are completed, including a trained tiny causal language model and a transparent local retrieval-augmented evidence pipeline. No production-scale model is claimed. See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
 unsupervised learning, neural-network foundations, CNNs, recurrent networks,
 autoencoders, transformers, generative models, multimodal AI and reinforcement learning.
 
@@ -133,6 +134,7 @@ AI_Learning/
 │   ├── diffusion.py
 │   ├── audio_features.py
 │   ├── vision_language.py
+│   ├── geometry3d.py
 │   └── gnn.py
 ├── language_models/
 │   ├── tokenizer.py
@@ -281,8 +283,7 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Explore variational autoencoders, GANs and diffusion.
-- Extend to audio, vision-language and 3D experiments.
-- Continue into reinforcement learning and practical deployment.
+- Explore value-based and policy-based reinforcement learning.
+- Continue into practical deployment, monitoring and reproducible evaluation.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
