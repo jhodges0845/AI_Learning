@@ -1,5 +1,6 @@
 import numpy as np
 import pytest
+from sklearn.calibration import CalibratedClassifierCV
 from sklearn.model_selection import StratifiedKFold, cross_validate
 
 from supervised.classification.support_vector_machine import SupportVectorMachineModel
@@ -16,15 +17,15 @@ def test_linear_scores_and_support_vectors():
     scores = model.decision_function(X)
     np.testing.assert_array_equal(scores > 0, y == 1)
     assert set(model.model.named_steps["svm"].support_) == {1, 2}
-    with pytest.raises(RuntimeError, match="probability=True"):
+    with pytest.raises(RuntimeError, match="calibrated estimator"):
         model.predict_proba(X)
 
 
-def test_probabilities_opt_in():
+def test_separate_calibration():
     X = np.arange(20.).reshape(-1, 1)
     y = (X[:, 0] >= 10).astype(int)
-    model = SupportVectorMachineModel(probability=True)
-    model.train(X, y)
+    model = CalibratedClassifierCV(SupportVectorMachineModel().model,
+                                   cv=3, ensemble=False).fit(X, y)
     probabilities = model.predict_proba(X)
     assert probabilities.shape == (20, 2)
     np.testing.assert_allclose(probabilities.sum(axis=1), 1.)

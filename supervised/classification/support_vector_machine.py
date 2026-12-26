@@ -10,16 +10,14 @@ from .base import ClassificationModel
 class SupportVectorMachineModel(ClassificationModel):
     """Soft-margin SVC with linear or radial basis function kernels.
 
-    Probability estimation is explicit and off by default. The decision
-    function exposes signed scores, which are not probabilities.
+    Use decision_function for signed scores, not probabilities. Calibration
+    requires a separate fitted estimator (see the notebook).
     """
 
-    def __init__(self, C=1.0, kernel="rbf", gamma="scale", probability=False,
-                 random_state=42):
+    def __init__(self, C=1.0, kernel="rbf", gamma="scale"):
         super().__init__(Pipeline([
             ("scale", StandardScaler()),
-            ("svm", SVC(C=C, kernel=kernel, gamma=gamma,
-                        probability=probability, random_state=random_state)),
+            ("svm", SVC(C=C, kernel=kernel, gamma=gamma)),
         ]))
 
     def decision_function(self, X):
@@ -28,6 +26,4 @@ class SupportVectorMachineModel(ClassificationModel):
 
     def predict_proba(self, X):
         self._check_trained()
-        if not self.model.named_steps["svm"].probability:
-            raise RuntimeError("Enable probability=True before training to estimate probabilities.")
-        return super().predict_proba(X)
+        raise RuntimeError("SVM scores are not probabilities; fit a separate calibrated estimator.")
