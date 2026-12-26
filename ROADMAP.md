@@ -53,7 +53,7 @@ where it breaks.
 - [x] Encoder and decoder objectives; next-token prediction with a tiny corpus.
 - [x] Generation: sampling, temperature, top-k and top-p; measure output behavior.
 - [x] Fine-tuning and parameter-efficient adaptation: full tuning and low-rank readout adaptation.
-- [ ] Retrieval-augmented generation using small local models or toy examples; distinguish training from retrieval.
+- [x] Retrieval-augmented generation using small local models or toy examples; distinguish training from retrieval.
 
 ## Stage 6 — Generative and multimodal learning
 

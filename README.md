@@ -47,10 +47,11 @@ and visualizations.
 | Tiny decoder-only LM (optional) | [31 — Next-token training](notebooks/optional/31_tiny_decoder_lm.ipynb) | [Decoder](language_models/decoder.py), [LM data](language_models/lm_data.py) |
 | Autoregressive generation (optional) | [32 — Sampling and generation](notebooks/optional/32_generation.ipynb) | [Python module](language_models/generation.py) |
 | Fine-tuning and PEFT (optional) | [33 — Adapt a tiny LM](notebooks/optional/33_finetuning_peft.ipynb) | [Python module](language_models/adaptation.py) |
+| Retrieval-augmented generation | [34 — RAG evidence pipeline](notebooks/34_retrieval_augmented_generation.ipynb) | [Python module](language_models/retrieval.py) |
 
 ## Learning Roadmap
 
-See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
+Stages 1–5 are completed, including a trained tiny causal language model and a transparent local retrieval-augmented evidence pipeline. No production-scale model is claimed. See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
 unsupervised learning, neural-network foundations, CNNs, recurrent networks,
 autoencoders, transformers, generative models, multimodal AI and reinforcement learning.
 
@@ -102,7 +103,8 @@ AI_Learning/
 │   ├── test_attention.py
 │   ├── test_transformer.py
 │   ├── test_lm_data.py
-│   └── test_generation.py
+│   ├── test_generation.py
+│   └── test_retrieval.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -131,7 +133,8 @@ AI_Learning/
 │   ├── generation.py
 │   ├── toy_corpus.py
 │   ├── toy_decoder.py
-│   └── adaptation.py
+│   ├── adaptation.py
+│   └── retrieval.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
