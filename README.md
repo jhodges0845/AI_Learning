@@ -55,6 +55,7 @@ and visualizations.
 | Audio features and classification | [39 — Audio features](notebooks/39_audio_features.ipynb) | [Python module](neural_networks/audio_features.py) |
 | Vision-language contrastive learning (optional) | [40 — Vision-language](notebooks/optional/40_vision_language.ipynb) | [Python module](neural_networks/vision_language.py) |
 | 3D geometric learning | [41 — Meshes and point clouds](notebooks/41_geometry3d.ipynb) | [Python module](neural_networks/geometry3d.py) |
+| Reinforcement learning and Q-learning | [42 — Grid MDP and Q-learning](notebooks/42_q_learning.ipynb) | [Python module](reinforcement_learning/q_learning.py) |
 
 ## Learning Roadmap
 
@@ -148,6 +149,8 @@ AI_Learning/
 │   ├── toy_decoder.py
 │   ├── adaptation.py
 │   └── retrieval.py
+├── reinforcement_learning/
+│   └── q_learning.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks

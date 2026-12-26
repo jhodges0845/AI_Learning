@@ -68,7 +68,7 @@ where it breaks.
 
 ## Stage 7 — Sequential decisions and practical ML
 
-- [ ] Reinforcement learning: policies, rewards, value functions and Q-learning.
+- [x] Reinforcement learning: policies, rewards, value functions and Q-learning.
 - [ ] Policy gradients and exploration in a toy environment.
 - [ ] Deployment and monitoring: model serialization, drift, failure modes and
   reproducible evaluation.
