@@ -23,6 +23,7 @@ and visualizations.
 | k-nearest neighbors | [07 — Nearest neighbors](notebooks/07_nearest_neighbors.ipynb) | [Python module](supervised/classification/nearest_neighbors.py) |
 | Naive Bayes | [08 — Naive Bayes](notebooks/08_naive_bayes.ipynb) | [Python module](supervised/classification/naive_bayes.py) |
 | Support vector machines | [09 — Support vector machines](notebooks/09_support_vector_machines.ipynb) | [Python module](supervised/classification/support_vector_machine.py) |
+| Bagging and random forests | [10 — Bagging and random forests](notebooks/10_bagging_random_forests.ipynb) | [Python module](supervised/classification/random_forest.py) |
 
 ## Learning Roadmap
 
@@ -47,7 +48,8 @@ AI_Learning/
 │       ├── decision_tree.py
 │       ├── nearest_neighbors.py
 │       ├── naive_bayes.py
-│       └── support_vector_machine.py
+│       ├── support_vector_machine.py
+│       └── random_forest.py
 ├── tests/
 │   ├── test_linear_regression.py
 │   ├── test_supervised_models.py
@@ -55,7 +57,8 @@ AI_Learning/
 │   ├── test_regularized_regression.py
 │   ├── test_nearest_neighbors.py
 │   ├── test_naive_bayes.py
-│   └── test_support_vector_machine.py
+│   ├── test_support_vector_machine.py
+│   └── test_random_forest.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/
