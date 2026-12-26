@@ -51,7 +51,7 @@ where it breaks.
 - [x] Attention: queries, keys, values, masking and scaled dot products.
 - [x] Transformers: multi-head attention, position, residuals and normalization.
 - [x] Encoder and decoder objectives; next-token prediction with a tiny corpus.
-- [ ] Generation: sampling, temperature, top-k and top-p; measure output behavior.
+- [x] Generation: sampling, temperature, top-k and top-p; measure output behavior.
 - [ ] Fine-tuning, parameter-efficient adaptation and retrieval-augmented generation
   using small local models or toy examples; distinguish training from retrieval.
 
