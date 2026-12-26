@@ -64,7 +64,7 @@ where it breaks.
 - [x] Diffusion: forward noise, reverse denoising and simple sampling.
 - [x] Audio: spectrograms, embeddings and a small audio classification experiment.
 - [x] Vision-language and contrastive learning: shared representation spaces.
-- [ ] 3D: point-cloud/mesh representations, simple geometric learning experiments.
+- [x] 3D: point-cloud/mesh representations, simple geometric learning experiments.
 
 ## Stage 7 — Sequential decisions and practical ML
 
