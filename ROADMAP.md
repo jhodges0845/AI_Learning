@@ -15,7 +15,7 @@ where it breaks.
 - [x] Regularized regression: ridge, lasso and elastic net.
 - [x] k-nearest neighbors: distance, scaling, neighborhood size and voting.
 - [x] Naive Bayes: priors, Gaussian likelihoods, smoothing and conditional independence.
-- [ ] Support vector machines.
+- [x] Support vector machines: margins, support vectors, kernels and scaling.
 - [ ] Ensembles: bagging, random forests and gradient boosting.
 
 ## Stage 2 — Unsupervised learning and representations
