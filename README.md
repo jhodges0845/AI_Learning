@@ -53,6 +53,7 @@ and visualizations.
 | Generative adversarial networks (optional) | [37 — GAN](notebooks/optional/37_gan.ipynb) | [Python module](neural_networks/gan.py) |
 | Denoising diffusion (optional) | [38 — Diffusion](notebooks/optional/38_diffusion.ipynb) | [Python module](neural_networks/diffusion.py) |
 | Audio features and classification | [39 — Audio features](notebooks/39_audio_features.ipynb) | [Python module](neural_networks/audio_features.py) |
+| Vision-language contrastive learning (optional) | [40 — Vision-language](notebooks/optional/40_vision_language.ipynb) | [Python module](neural_networks/vision_language.py) |
 
 ## Learning Roadmap
 
@@ -131,6 +132,7 @@ AI_Learning/
 │   ├── gan.py
 │   ├── diffusion.py
 │   ├── audio_features.py
+│   ├── vision_language.py
 │   └── gnn.py
 ├── language_models/
 │   ├── tokenizer.py
@@ -248,7 +250,7 @@ python scripts/check_notebooks.py
 
 The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
 
-### Optional framework lessons 21, 25, 31, 32, 33, 35, 36, 37 and 38: HIPS Autograd
+### Optional framework lessons 21, 25, 31, 32, 33, 35, 36, 37, 38 and 40: HIPS Autograd
 
 After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
 
