@@ -14,7 +14,8 @@ where it breaks.
 - [x] Evaluation: cross-validation, leakage, imbalance, thresholds and calibration.
 - [x] Regularized regression: ridge, lasso and elastic net.
 - [x] k-nearest neighbors: distance, scaling, neighborhood size and voting.
-- [ ] Naive Bayes and support vector machines.
+- [x] Naive Bayes: priors, Gaussian likelihoods, smoothing and conditional independence.
+- [ ] Support vector machines.
 - [ ] Ensembles: bagging, random forests and gradient boosting.
 
 ## Stage 2 — Unsupervised learning and representations
