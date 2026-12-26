@@ -49,7 +49,7 @@ where it breaks.
 
 - [x] Embeddings and tokenization: representation, similarity and subwords.
 - [x] Attention: queries, keys, values, masking and scaled dot products.
-- [ ] Transformers: multi-head attention, position, residuals and normalization.
+- [x] Transformers: multi-head attention, position, residuals and normalization.
 - [ ] Encoder and decoder objectives; next-token prediction with a tiny corpus.
 - [ ] Generation: sampling, temperature, top-k and top-p; measure output behavior.
 - [ ] Fine-tuning, parameter-efficient adaptation and retrieval-augmented generation

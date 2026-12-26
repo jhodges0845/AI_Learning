@@ -43,6 +43,7 @@ and visualizations.
 | Graph neural networks | [27 — Graph neural networks](notebooks/27_graph_networks.ipynb) | [Python module](neural_networks/gnn.py) |
 | Tokenization and embeddings | [28 — Tokens and embeddings](notebooks/28_tokenization_embeddings.ipynb) | [Tokenizer](language_models/tokenizer.py), [Embeddings](language_models/embeddings.py) |
 | Scaled dot-product attention | [29 — Attention](notebooks/29_attention.ipynb) | [Python module](language_models/attention.py) |
+| Transformer blocks | [30 — Transformer blocks](notebooks/30_transformer_blocks.ipynb) | [Python module](language_models/transformer.py) |
 
 ## Learning Roadmap
 
@@ -95,7 +96,8 @@ AI_Learning/
 │   ├── test_autoencoder.py
 │   ├── test_gnn.py
 │   ├── test_language_tokens.py
-│   └── test_attention.py
+│   ├── test_attention.py
+│   └── test_transformer.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -117,7 +119,8 @@ AI_Learning/
 ├── language_models/
 │   ├── tokenizer.py
 │   ├── embeddings.py
-│   └── attention.py
+│   ├── attention.py
+│   └── transformer.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
