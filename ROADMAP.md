@@ -32,7 +32,7 @@ where it breaks.
 - [x] Multilayer perceptron: activation functions and nonlinear approximation.
 - [x] Backpropagation: chain rule, numerical gradient checks and gradient descent.
 - [x] Optimizers: SGD, momentum, Adam; visualize optimization trajectories.
-- [ ] Regularization, initialization, normalization and learning curves.
+- [x] Regularization, initialization, normalization and learning curves.
 - [ ] Reimplement a small MLP with an automatic differentiation framework and
   compare with the NumPy implementation.
 
