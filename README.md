@@ -42,6 +42,7 @@ and visualizations.
 | Autoencoders | [26 — Autoencoders and denoising](notebooks/26_autoencoders.ipynb) | [Python module](neural_networks/autoencoder.py) |
 | Graph neural networks | [27 — Graph neural networks](notebooks/27_graph_networks.ipynb) | [Python module](neural_networks/gnn.py) |
 | Tokenization and embeddings | [28 — Tokens and embeddings](notebooks/28_tokenization_embeddings.ipynb) | [Tokenizer](language_models/tokenizer.py), [Embeddings](language_models/embeddings.py) |
+| Scaled dot-product attention | [29 — Attention](notebooks/29_attention.ipynb) | [Python module](language_models/attention.py) |
 
 ## Learning Roadmap
 
@@ -93,7 +94,8 @@ AI_Learning/
 │   ├── test_rnn.py
 │   ├── test_autoencoder.py
 │   ├── test_gnn.py
-│   └── test_language_tokens.py
+│   ├── test_language_tokens.py
+│   └── test_attention.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -114,7 +116,8 @@ AI_Learning/
 │   └── gnn.py
 ├── language_models/
 │   ├── tokenizer.py
-│   └── embeddings.py
+│   ├── embeddings.py
+│   └── attention.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks

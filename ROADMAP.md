@@ -48,7 +48,7 @@ where it breaks.
 ## Stage 5 — Attention and language models
 
 - [x] Embeddings and tokenization: representation, similarity and subwords.
-- [ ] Attention: queries, keys, values, masking and scaled dot products.
+- [x] Attention: queries, keys, values, masking and scaled dot products.
 - [ ] Transformers: multi-head attention, position, residuals and normalization.
 - [ ] Encoder and decoder objectives; next-token prediction with a tiny corpus.
 - [ ] Generation: sampling, temperature, top-k and top-p; measure output behavior.
