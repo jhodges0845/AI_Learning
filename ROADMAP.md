@@ -43,7 +43,7 @@ where it breaks.
 - [x] RNNs: recurrence, sequence prediction and vanishing gradients.
 - [x] LSTM and GRU: gating and longer-range dependencies.
 - [x] Autoencoders: bottlenecks, denoising and latent representations.
-- [ ] Graph neural networks: message passing on a small graph.
+- [x] Graph neural networks: message passing on a small graph.
 
 ## Stage 5 — Attention and language models
 
