@@ -39,6 +39,7 @@ and visualizations.
 | Residual networks | [23 — Residual networks](notebooks/23_residual_networks.ipynb) | [Python module](neural_networks/residual.py) |
 | Recurrent neural networks | [24 — RNNs and BPTT](notebooks/24_recurrent_networks.ipynb) | [Python module](neural_networks/rnn.py) |
 | LSTM and GRU (optional) | [25 — Gated recurrence](notebooks/optional/25_gated_recurrent_networks.ipynb) | [Python module](neural_networks/gated_rnn.py) |
+| Autoencoders | [26 — Autoencoders and denoising](notebooks/26_autoencoders.ipynb) | [Python module](neural_networks/autoencoder.py) |
 
 ## Learning Roadmap
 
@@ -87,7 +88,8 @@ AI_Learning/
 │   ├── test_regularization.py
 │   ├── test_cnn.py
 │   ├── test_residual.py
-│   └── test_rnn.py
+│   ├── test_rnn.py
+│   └── test_autoencoder.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -103,7 +105,8 @@ AI_Learning/
 │   ├── cnn.py
 │   ├── residual.py
 │   ├── rnn.py
-│   └── gated_rnn.py
+│   ├── gated_rnn.py
+│   └── autoencoder.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
