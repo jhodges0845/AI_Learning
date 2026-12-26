@@ -51,6 +51,7 @@ and visualizations.
 | Controlled conditional accuracy (optional) | [35 — Compositional commands](notebooks/optional/35_conditional_accuracy.ipynb) | [Python module](language_models/compositional.py) |
 | Variational autoencoder (optional) | [36 — VAE and latent sampling](notebooks/optional/36_variational_autoencoder.ipynb) | [Python module](neural_networks/vae.py) |
 | Generative adversarial networks (optional) | [37 — GAN](notebooks/optional/37_gan.ipynb) | [Python module](neural_networks/gan.py) |
+| Denoising diffusion (optional) | [38 — Diffusion](notebooks/optional/38_diffusion.ipynb) | [Python module](neural_networks/diffusion.py) |
 
 ## Learning Roadmap
 
@@ -127,6 +128,7 @@ AI_Learning/
 │   ├── autoencoder.py
 │   ├── vae.py
 │   ├── gan.py
+│   ├── diffusion.py
 │   └── gnn.py
 ├── language_models/
 │   ├── tokenizer.py
@@ -244,7 +246,7 @@ python scripts/check_notebooks.py
 
 The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
 
-### Optional framework lessons 21, 25, 31, 32, 33, 35, 36 and 37: HIPS Autograd
+### Optional framework lessons 21, 25, 31, 32, 33, 35, 36, 37 and 38: HIPS Autograd
 
 After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
 

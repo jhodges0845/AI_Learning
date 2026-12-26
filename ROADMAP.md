@@ -61,7 +61,7 @@ where it breaks.
 
 - [x] Variational autoencoders: latent distributions, KL divergence and sampling.
 - [x] GANs: generator/discriminator objectives, instability and mode collapse.
-- [ ] Diffusion: forward noise, reverse denoising and simple sampling.
+- [x] Diffusion: forward noise, reverse denoising and simple sampling.
 - [ ] Audio: spectrograms, embeddings and a small audio classification experiment.
 - [ ] Vision-language and contrastive learning: shared representation spaces.
 - [ ] 3D: point-cloud/mesh representations, simple geometric learning experiments.
