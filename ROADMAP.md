@@ -59,7 +59,7 @@ where it breaks.
 
 ## Stage 6 — Generative and multimodal learning
 
-- [ ] Variational autoencoders: latent distributions, KL divergence and sampling.
+- [x] Variational autoencoders: latent distributions, KL divergence and sampling.
 - [ ] GANs: generator/discriminator objectives, instability and mode collapse.
 - [ ] Diffusion: forward noise, reverse denoising and simple sampling.
 - [ ] Audio: spectrograms, embeddings and a small audio classification experiment.
