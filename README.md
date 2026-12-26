@@ -27,6 +27,7 @@ and visualizations.
 | Gradient boosting | [11 — Gradient boosting](notebooks/11_gradient_boosting.ipynb) | [Python module](supervised/classification/gradient_boosting.py) |
 | K-means clustering | [12 — K-means](notebooks/12_kmeans.ipynb) | [Python module](unsupervised/kmeans.py) |
 | Hierarchical clustering and DBSCAN | [13 — Hierarchical and density clustering](notebooks/13_hierarchical_dbscan.ipynb) | [Python module](unsupervised/hierarchical_density.py) |
+| Principal component analysis | [14 — PCA](notebooks/14_pca.ipynb) | [Python module](unsupervised/pca.py) |
 
 ## Learning Roadmap
 
@@ -65,10 +66,12 @@ AI_Learning/
 │   ├── test_random_forest.py
 │   ├── test_gradient_boosting.py
 │   ├── test_kmeans.py
-│   └── test_hierarchical_density.py
+│   ├── test_hierarchical_density.py
+│   └── test_pca.py
 ├── unsupervised/
 │   ├── kmeans.py
-│   └── hierarchical_density.py
+│   ├── hierarchical_density.py
+│   └── pca.py
 ├── neural_networks/
 ├── notebooks/
 ├── scripts/check_notebooks.py
