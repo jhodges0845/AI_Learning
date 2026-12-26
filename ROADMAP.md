@@ -33,7 +33,7 @@ where it breaks.
 - [x] Backpropagation: chain rule, numerical gradient checks and gradient descent.
 - [x] Optimizers: SGD, momentum, Adam; visualize optimization trajectories.
 - [x] Regularization, initialization, normalization and learning curves.
-- [ ] Reimplement a small MLP with an automatic differentiation framework and
+- [x] Reimplement a small MLP with an automatic differentiation framework and
   compare with the NumPy implementation.
 
 ## Stage 4 — Specialized architectures

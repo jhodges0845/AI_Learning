@@ -1,5 +1,6 @@
 """Validate and execute each notebook in a clean kernel, without modifying files."""
 
+import argparse
 from pathlib import Path
 
 import nbformat
@@ -8,6 +9,13 @@ from nbclient import NotebookClient
 
 def main():
     notebook_dir = Path(__file__).resolve().parents[1] / "notebooks"
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--autodiff", action="store_true", help="Execute the optional framework notebook only.")
+    args = parser.parse_args()
+    if args.autodiff:
+        notebook_dir = notebook_dir / "optional"
+    else:
+        print("Core notebooks only; run --autodiff for the optional framework lesson.", flush=True)
     paths = sorted(notebook_dir.glob("*.ipynb"))
     if not paths:
         raise RuntimeError("No notebooks found")
