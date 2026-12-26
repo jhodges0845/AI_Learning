@@ -21,7 +21,7 @@ where it breaks.
 
 ## Stage 2 — Unsupervised learning and representations
 
-- [ ] k-means: assignment, centroid updates, initialization and silhouette score.
+- [x] k-means: assignment, centroid updates, initialization and silhouette score.
 - [ ] Hierarchical clustering and DBSCAN: density and cluster shape.
 - [ ] PCA: variance, eigenvectors, projection and reconstruction error.
 - [ ] Anomaly detection: isolation forests and reconstruction-based methods.
