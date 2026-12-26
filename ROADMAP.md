@@ -28,7 +28,7 @@ where it breaks.
 
 ## Stage 3 — Neural-network foundations
 
-- [ ] Perceptron and linear decision boundaries.
+- [x] Perceptron and linear decision boundaries.
 - [ ] Multilayer perceptron: activation functions and nonlinear approximation.
 - [ ] Backpropagation: chain rule, numerical gradient checks and gradient descent.
 - [ ] Optimizers: SGD, momentum, Adam; visualize optimization trajectories.

@@ -8,7 +8,7 @@ Rather than treating machine learning as a collection of isolated notebooks, thi
 
 ## Current Focus
 
-The supervised foundations and unsupervised learning lessons include reusable models and hands-on notebooks.
+The supervised foundations, unsupervised learning and neural network lessons include reusable models and hands-on notebooks.
 Each new lesson uses seeded data, a reproducible experiment, evaluation metrics,
 and visualizations.
 
@@ -29,6 +29,7 @@ and visualizations.
 | Hierarchical clustering and DBSCAN | [13 — Hierarchical and density clustering](notebooks/13_hierarchical_dbscan.ipynb) | [Python module](unsupervised/hierarchical_density.py) |
 | Principal component analysis | [14 — PCA](notebooks/14_pca.ipynb) | [Python module](unsupervised/pca.py) |
 | Anomaly detection | [15 — Anomaly detection](notebooks/15_anomaly_detection.ipynb) | [Python module](unsupervised/anomaly_detection.py) |
+| Perceptron | [16 — Perceptron](notebooks/16_perceptron.ipynb) | [Python module](neural_networks/perceptron.py) |
 
 ## Learning Roadmap
 
@@ -69,13 +70,15 @@ AI_Learning/
 │   ├── test_kmeans.py
 │   ├── test_hierarchical_density.py
 │   ├── test_pca.py
-│   └── test_anomaly_detection.py
+│   ├── test_anomaly_detection.py
+│   └── test_perceptron.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
 │   ├── pca.py
 │   └── anomaly_detection.py
 ├── neural_networks/
+│   └── perceptron.py
 ├── notebooks/
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md
