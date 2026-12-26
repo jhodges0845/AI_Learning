@@ -35,6 +35,7 @@ and visualizations.
 | Optimizers: SGD, momentum and Adam | [19 — Optimizers](notebooks/19_optimizers.ipynb) | [Python module](neural_networks/optimizers.py) |
 | Regularization, initialization and normalization | [20 — Stable neural training](notebooks/20_regularization_initialization.ipynb) | [Python module](neural_networks/regularization.py) |
 | Automatic differentiation (optional) | [21 — Autograd comparison](notebooks/optional/21_autodiff.ipynb) | [Python module](neural_networks/autodiff_mlp.py) |
+| Convolutional neural networks | [22 — CNNs](notebooks/22_convolutional_networks.ipynb) | [Python module](neural_networks/cnn.py) |
 
 ## Learning Roadmap
 
@@ -80,7 +81,8 @@ AI_Learning/
 │   ├── test_mlp.py
 │   ├── test_backprop.py
 │   ├── test_optimizers.py
-│   └── test_regularization.py
+│   ├── test_regularization.py
+│   └── test_cnn.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -92,7 +94,8 @@ AI_Learning/
 │   ├── backprop.py
 │   ├── optimizers.py
 │   ├── regularization.py
-│   └── autodiff_mlp.py
+│   ├── autodiff_mlp.py
+│   └── cnn.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
