@@ -44,6 +44,7 @@ and visualizations.
 | Tokenization and embeddings | [28 — Tokens and embeddings](notebooks/28_tokenization_embeddings.ipynb) | [Tokenizer](language_models/tokenizer.py), [Embeddings](language_models/embeddings.py) |
 | Scaled dot-product attention | [29 — Attention](notebooks/29_attention.ipynb) | [Python module](language_models/attention.py) |
 | Transformer blocks | [30 — Transformer blocks](notebooks/30_transformer_blocks.ipynb) | [Python module](language_models/transformer.py) |
+| Tiny decoder-only LM (optional) | [31 — Next-token training](notebooks/optional/31_tiny_decoder_lm.ipynb) | [Decoder](language_models/decoder.py), [LM data](language_models/lm_data.py) |
 
 ## Learning Roadmap
 
@@ -97,7 +98,8 @@ AI_Learning/
 │   ├── test_gnn.py
 │   ├── test_language_tokens.py
 │   ├── test_attention.py
-│   └── test_transformer.py
+│   ├── test_transformer.py
+│   └── test_lm_data.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -120,7 +122,9 @@ AI_Learning/
 │   ├── tokenizer.py
 │   ├── embeddings.py
 │   ├── attention.py
-│   └── transformer.py
+│   ├── transformer.py
+│   ├── lm_data.py
+│   └── decoder.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -225,7 +229,7 @@ python scripts/check_notebooks.py
 
 The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
 
-### Optional framework lessons 21 and 25: HIPS Autograd
+### Optional framework lessons 21, 25 and 31: HIPS Autograd
 
 After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
 
