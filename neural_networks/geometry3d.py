@@ -18,7 +18,7 @@ def primitive_mesh(label,seed):
         if label==LABELS[1]: scale[0]*=rng.uniform(2.2,3.)
     elif label=="tetrahedron":
         V=np.array([[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]],dtype=float)
-        F=np.array([[0,2,1],[0,1,3],[0,3,2],[1,2,3]])
+        F=np.array([[0,1,2],[0,3,1],[0,2,3],[1,3,2]])
         scale=rng.uniform(.85,1.15,3)
     elif label=="octahedron":
         V=np.array([[1,0,0],[-1,0,0],[0,1,0],[0,-1,0],[0,0,1],[0,0,-1]],dtype=float)

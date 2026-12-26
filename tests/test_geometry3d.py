@@ -42,3 +42,14 @@ def test_source_split_meshes_and_reproducibility():
     assert all(np.array_equal(x,y) for x,y in zip(a,b))
     assert a[-1].shape==(16,32,3)
     assert np.array_equal(a[0][::2],a[0][1::2])
+
+
+def test_closed_primitive_outward_winding_and_positive_volume():
+    for label in LABELS:
+        V,F=primitive_mesh(label,13)
+        tri=V[F]
+        normals=np.cross(tri[:,1]-tri[:,0],tri[:,2]-tri[:,0])
+        vectors=tri.mean(axis=1)-V.mean(axis=0)
+        assert np.all(np.sum(normals*vectors,axis=1)>0),label
+        volume=np.sum(np.einsum("ij,ij->i",tri[:,0],np.cross(tri[:,1],tri[:,2])))/6
+        assert volume>0,label
