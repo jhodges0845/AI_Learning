@@ -55,6 +55,8 @@ where it breaks.
 - [x] Fine-tuning and parameter-efficient adaptation: full tuning and low-rank readout adaptation.
 - [x] Retrieval-augmented generation using small local models or toy examples; distinguish training from retrieval.
 
+- [x] Extension: conditional accuracy and exact compositional completion; distinguish predictable answers from stochastic all-token targets.
+
 ## Stage 6 — Generative and multimodal learning
 
 - [ ] Variational autoencoders: latent distributions, KL divergence and sampling.
