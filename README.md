@@ -24,6 +24,7 @@ and visualizations.
 | Naive Bayes | [08 — Naive Bayes](notebooks/08_naive_bayes.ipynb) | [Python module](supervised/classification/naive_bayes.py) |
 | Support vector machines | [09 — Support vector machines](notebooks/09_support_vector_machines.ipynb) | [Python module](supervised/classification/support_vector_machine.py) |
 | Bagging and random forests | [10 — Bagging and random forests](notebooks/10_bagging_random_forests.ipynb) | [Python module](supervised/classification/random_forest.py) |
+| Gradient boosting | [11 — Gradient boosting](notebooks/11_gradient_boosting.ipynb) | [Python module](supervised/classification/gradient_boosting.py) |
 
 ## Learning Roadmap
 
@@ -49,7 +50,8 @@ AI_Learning/
 │       ├── nearest_neighbors.py
 │       ├── naive_bayes.py
 │       ├── support_vector_machine.py
-│       └── random_forest.py
+│       ├── random_forest.py
+│       └── gradient_boosting.py
 ├── tests/
 │   ├── test_linear_regression.py
 │   ├── test_supervised_models.py
@@ -58,7 +60,8 @@ AI_Learning/
 │   ├── test_nearest_neighbors.py
 │   ├── test_naive_bayes.py
 │   ├── test_support_vector_machine.py
-│   └── test_random_forest.py
+│   ├── test_random_forest.py
+│   └── test_gradient_boosting.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/

@@ -17,7 +17,7 @@ where it breaks.
 - [x] Naive Bayes: priors, Gaussian likelihoods, smoothing and conditional independence.
 - [x] Support vector machines: margins, support vectors, kernels and scaling.
 - [x] Ensembles: bagging and random forests, out-of-bag estimates and permutation importance.
-- [ ] Ensembles: gradient boosting.
+- [x] Ensembles: gradient boosting, negative gradients, shrinkage and staged selection.
 
 ## Stage 2 — Unsupervised learning and representations
 
