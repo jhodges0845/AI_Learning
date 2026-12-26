@@ -23,7 +23,7 @@ where it breaks.
 
 - [x] k-means: assignment, centroid updates, initialization and silhouette score.
 - [x] Hierarchical clustering and DBSCAN: density and cluster shape.
-- [ ] PCA: variance, eigenvectors, projection and reconstruction error.
+- [x] PCA: variance, eigenvectors, projection and reconstruction error.
 - [ ] Anomaly detection: isolation forests and reconstruction-based methods.
 
 ## Stage 3 — Neural-network foundations
