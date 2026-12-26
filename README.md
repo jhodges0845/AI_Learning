@@ -52,6 +52,7 @@ and visualizations.
 | Variational autoencoder (optional) | [36 — VAE and latent sampling](notebooks/optional/36_variational_autoencoder.ipynb) | [Python module](neural_networks/vae.py) |
 | Generative adversarial networks (optional) | [37 — GAN](notebooks/optional/37_gan.ipynb) | [Python module](neural_networks/gan.py) |
 | Denoising diffusion (optional) | [38 — Diffusion](notebooks/optional/38_diffusion.ipynb) | [Python module](neural_networks/diffusion.py) |
+| Audio features and classification | [39 — Audio features](notebooks/39_audio_features.ipynb) | [Python module](neural_networks/audio_features.py) |
 
 ## Learning Roadmap
 
@@ -129,6 +130,7 @@ AI_Learning/
 │   ├── vae.py
 │   ├── gan.py
 │   ├── diffusion.py
+│   ├── audio_features.py
 │   └── gnn.py
 ├── language_models/
 │   ├── tokenizer.py
