@@ -18,6 +18,7 @@ and visualizations.
 | Polynomial regression | [02 — Polynomial regression](notebooks/02_polynomial_regression.ipynb) | [Python module](supervised/regression/polynomial_regression.py) |
 | Logistic regression | [03 — Logistic regression](notebooks/03_logistic_regression.ipynb) | [Python module](supervised/classification/logistic_regression.py) |
 | Decision trees | [04 — Decision trees](notebooks/04_decision_trees.ipynb) | [Python module](supervised/classification/decision_tree.py) |
+| Model evaluation | [05 — Model evaluation](notebooks/05_model_evaluation.ipynb) | [Python module](utils/evaluation.py) |
 
 ## Learning Roadmap
 
@@ -41,13 +42,15 @@ AI_Learning/
 │       └── decision_tree.py
 ├── tests/
 │   ├── test_linear_regression.py
-│   └── test_supervised_models.py
+│   ├── test_supervised_models.py
+│   └── test_evaluation.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md
 ├── utils/
+│   └── evaluation.py
 ├── requirements.txt
 └── README.md
 ```
@@ -137,7 +140,7 @@ The demo trains and evaluates the current linear regression implementation and d
 
 The repository includes a GitHub Actions workflow that runs the test suite on pushes and pull requests to `main`. This keeps the learning project grounded in the same repeatable validation practices used in production software development.
 
-Tests cover data generation, reproducibility, splitting, training state, prediction behavior, metrics, coefficients, probability normalization, scaling without leakage, and tree depth. CI also executes every notebook in a fresh kernel. Run the same notebook check locally with:
+Tests cover data generation, reproducibility, splitting, training state, prediction behavior, metrics, coefficients, probability normalization, scaling without leakage, tree depth, out-of-fold predictions, and binary metrics. CI also executes every notebook in a fresh kernel. Run the same notebook check locally with:
 
 ```bash
 python scripts/check_notebooks.py
@@ -163,7 +166,6 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-- Expand model evaluation with cross-validation, thresholds and imbalanced data.
 - Add regularized regression and additional classifiers.
 - Introduce clustering and PCA before moving into neural-network implementations.
 
