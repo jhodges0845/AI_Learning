@@ -52,8 +52,8 @@ where it breaks.
 - [x] Transformers: multi-head attention, position, residuals and normalization.
 - [x] Encoder and decoder objectives; next-token prediction with a tiny corpus.
 - [x] Generation: sampling, temperature, top-k and top-p; measure output behavior.
-- [ ] Fine-tuning, parameter-efficient adaptation and retrieval-augmented generation
-  using small local models or toy examples; distinguish training from retrieval.
+- [x] Fine-tuning and parameter-efficient adaptation: full tuning and low-rank readout adaptation.
+- [ ] Retrieval-augmented generation using small local models or toy examples; distinguish training from retrieval.
 
 ## Stage 6 — Generative and multimodal learning
 

@@ -46,6 +46,7 @@ and visualizations.
 | Transformer blocks | [30 — Transformer blocks](notebooks/30_transformer_blocks.ipynb) | [Python module](language_models/transformer.py) |
 | Tiny decoder-only LM (optional) | [31 — Next-token training](notebooks/optional/31_tiny_decoder_lm.ipynb) | [Decoder](language_models/decoder.py), [LM data](language_models/lm_data.py) |
 | Autoregressive generation (optional) | [32 — Sampling and generation](notebooks/optional/32_generation.ipynb) | [Python module](language_models/generation.py) |
+| Fine-tuning and PEFT (optional) | [33 — Adapt a tiny LM](notebooks/optional/33_finetuning_peft.ipynb) | [Python module](language_models/adaptation.py) |
 
 ## Learning Roadmap
 
@@ -129,7 +130,8 @@ AI_Learning/
 │   ├── decoder.py
 │   ├── generation.py
 │   ├── toy_corpus.py
-│   └── toy_decoder.py
+│   ├── toy_decoder.py
+│   └── adaptation.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -234,7 +236,7 @@ python scripts/check_notebooks.py
 
 The original `requirements.txt` includes optional heavier frameworks for future lessons. The lightweight core requirements are sufficient for all core notebooks and tests (default pytest discovers `tests/`).
 
-### Optional framework lessons 21, 25, 31 and 32: HIPS Autograd
+### Optional framework lessons 21, 25, 31, 32 and 33: HIPS Autograd
 
 After installing `requirements-core.txt` in the same environment, install the pinned CPU wheel separately. Autograd 1.9.1 is a small pure-Python wheel with NumPy as its only mandatory dependency; Python 3.11 is supported by the [release metadata](https://pypi.org/project/autograd/1.9.1/) and [package configuration](https://github.com/HIPS/autograd/blob/v1.9.1/pyproject.toml). No TensorFlow, CUDA or model downloads are required.
 
