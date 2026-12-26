@@ -33,6 +33,7 @@ and visualizations.
 | Multilayer perceptrons and activations | [17 — MLP and activations](notebooks/17_mlp_activations.ipynb) | [Python module](neural_networks/mlp.py) |
 | Backpropagation | [18 — Backpropagation](notebooks/18_backpropagation.ipynb) | [Python module](neural_networks/backprop.py) |
 | Optimizers: SGD, momentum and Adam | [19 — Optimizers](notebooks/19_optimizers.ipynb) | [Python module](neural_networks/optimizers.py) |
+| Regularization, initialization and normalization | [20 — Stable neural training](notebooks/20_regularization_initialization.ipynb) | [Python module](neural_networks/regularization.py) |
 
 ## Learning Roadmap
 
@@ -77,7 +78,8 @@ AI_Learning/
 │   ├── test_perceptron.py
 │   ├── test_mlp.py
 │   ├── test_backprop.py
-│   └── test_optimizers.py
+│   ├── test_optimizers.py
+│   └── test_regularization.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -87,7 +89,8 @@ AI_Learning/
 │   ├── perceptron.py
 │   ├── mlp.py
 │   ├── backprop.py
-│   └── optimizers.py
+│   ├── optimizers.py
+│   └── regularization.py
 ├── notebooks/
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md
