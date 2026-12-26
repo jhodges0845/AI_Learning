@@ -37,6 +37,7 @@ and visualizations.
 | Automatic differentiation (optional) | [21 — Autograd comparison](notebooks/optional/21_autodiff.ipynb) | [Python module](neural_networks/autodiff_mlp.py) |
 | Convolutional neural networks | [22 — CNNs](notebooks/22_convolutional_networks.ipynb) | [Python module](neural_networks/cnn.py) |
 | Residual networks | [23 — Residual networks](notebooks/23_residual_networks.ipynb) | [Python module](neural_networks/residual.py) |
+| Recurrent neural networks | [24 — RNNs and BPTT](notebooks/24_recurrent_networks.ipynb) | [Python module](neural_networks/rnn.py) |
 
 ## Learning Roadmap
 
@@ -84,7 +85,8 @@ AI_Learning/
 │   ├── test_optimizers.py
 │   ├── test_regularization.py
 │   ├── test_cnn.py
-│   └── test_residual.py
+│   ├── test_residual.py
+│   └── test_rnn.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -98,7 +100,8 @@ AI_Learning/
 │   ├── regularization.py
 │   ├── autodiff_mlp.py
 │   ├── cnn.py
-│   └── residual.py
+│   ├── residual.py
+│   └── rnn.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
