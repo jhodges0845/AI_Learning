@@ -31,6 +31,7 @@ and visualizations.
 | Anomaly detection | [15 — Anomaly detection](notebooks/15_anomaly_detection.ipynb) | [Python module](unsupervised/anomaly_detection.py) |
 | Perceptron | [16 — Perceptron](notebooks/16_perceptron.ipynb) | [Python module](neural_networks/perceptron.py) |
 | Multilayer perceptrons and activations | [17 — MLP and activations](notebooks/17_mlp_activations.ipynb) | [Python module](neural_networks/mlp.py) |
+| Backpropagation | [18 — Backpropagation](notebooks/18_backpropagation.ipynb) | [Python module](neural_networks/backprop.py) |
 
 ## Learning Roadmap
 
@@ -73,7 +74,8 @@ AI_Learning/
 │   ├── test_pca.py
 │   ├── test_anomaly_detection.py
 │   ├── test_perceptron.py
-│   └── test_mlp.py
+│   ├── test_mlp.py
+│   └── test_backprop.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -81,7 +83,8 @@ AI_Learning/
 │   └── anomaly_detection.py
 ├── neural_networks/
 │   ├── perceptron.py
-│   └── mlp.py
+│   ├── mlp.py
+│   └── backprop.py
 ├── notebooks/
 ├── scripts/check_notebooks.py
 ├── ROADMAP.md

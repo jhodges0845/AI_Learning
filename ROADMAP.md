@@ -30,7 +30,7 @@ where it breaks.
 
 - [x] Perceptron and linear decision boundaries.
 - [x] Multilayer perceptron: activation functions and nonlinear approximation.
-- [ ] Backpropagation: chain rule, numerical gradient checks and gradient descent.
+- [x] Backpropagation: chain rule, numerical gradient checks and gradient descent.
 - [ ] Optimizers: SGD, momentum, Adam; visualize optimization trajectories.
 - [ ] Regularization, initialization, normalization and learning curves.
 - [ ] Reimplement a small MLP with an automatic differentiation framework and
