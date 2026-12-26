@@ -21,6 +21,7 @@ and visualizations.
 | Model evaluation | [05 — Model evaluation](notebooks/05_model_evaluation.ipynb) | [Python module](utils/evaluation.py) |
 | Regularized regression | [06 — Regularized regression](notebooks/06_regularized_regression.ipynb) | [Python module](supervised/regression/regularized_regression.py) |
 | k-nearest neighbors | [07 — Nearest neighbors](notebooks/07_nearest_neighbors.ipynb) | [Python module](supervised/classification/nearest_neighbors.py) |
+| Naive Bayes | [08 — Naive Bayes](notebooks/08_naive_bayes.ipynb) | [Python module](supervised/classification/naive_bayes.py) |
 
 ## Learning Roadmap
 
@@ -43,13 +44,15 @@ AI_Learning/
 │       ├── base.py
 │       ├── logistic_regression.py
 │       ├── decision_tree.py
-│       └── nearest_neighbors.py
+│       ├── nearest_neighbors.py
+│       └── naive_bayes.py
 ├── tests/
 │   ├── test_linear_regression.py
 │   ├── test_supervised_models.py
 │   ├── test_evaluation.py
 │   ├── test_regularized_regression.py
-│   └── test_nearest_neighbors.py
+│   ├── test_nearest_neighbors.py
+│   └── test_naive_bayes.py
 ├── unsupervised/
 ├── neural_networks/
 ├── notebooks/
