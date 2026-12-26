@@ -36,6 +36,7 @@ and visualizations.
 | Regularization, initialization and normalization | [20 — Stable neural training](notebooks/20_regularization_initialization.ipynb) | [Python module](neural_networks/regularization.py) |
 | Automatic differentiation (optional) | [21 — Autograd comparison](notebooks/optional/21_autodiff.ipynb) | [Python module](neural_networks/autodiff_mlp.py) |
 | Convolutional neural networks | [22 — CNNs](notebooks/22_convolutional_networks.ipynb) | [Python module](neural_networks/cnn.py) |
+| Residual networks | [23 — Residual networks](notebooks/23_residual_networks.ipynb) | [Python module](neural_networks/residual.py) |
 
 ## Learning Roadmap
 
@@ -82,7 +83,8 @@ AI_Learning/
 │   ├── test_backprop.py
 │   ├── test_optimizers.py
 │   ├── test_regularization.py
-│   └── test_cnn.py
+│   ├── test_cnn.py
+│   └── test_residual.py
 ├── unsupervised/
 │   ├── kmeans.py
 │   ├── hierarchical_density.py
@@ -95,7 +97,8 @@ AI_Learning/
 │   ├── optimizers.py
 │   ├── regularization.py
 │   ├── autodiff_mlp.py
-│   └── cnn.py
+│   ├── cnn.py
+│   └── residual.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
