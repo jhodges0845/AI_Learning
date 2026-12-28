@@ -59,6 +59,17 @@ and visualizations.
 | Policy gradients and exploration | [43 — REINFORCE](notebooks/43_policy_gradient.ipynb) | [Python module](reinforcement_learning/policy_gradient.py) |
 | Offline deployment and monitoring | [44 — Packaging and monitoring](notebooks/44_deployment_monitoring.ipynb) | [Python module](practical_ml/deployment.py) |
 
+## Phase 2 — Assistant systems
+
+| Lesson | Notebook | Implementation |
+| --- | --- | --- |
+| Instruction following and structured tool use | [45 — Instruction routing and tool use](notebooks/45_instruction_tool_use.ipynb) | [Python module](assistant_systems/tool_use.py) |
+
+Lesson 45 uses a small learned intent classifier and a keyword baseline with
+a deterministic allowlisted sandbox dispatcher. It illustrates the difference
+between supervised routing, structured arguments, validation, confirmation and
+grounded results; it does not train a general-purpose instruction-following LLM.
+
 ## Learning Roadmap
 
 Stages 1–7 of the original roadmap are completed, including a trained tiny causal language model and a transparent local retrieval-augmented evidence pipeline. No production-scale model is claimed. See the [detailed roadmap](ROADMAP.md) for the path from classical ML through
@@ -156,6 +167,8 @@ AI_Learning/
 │   └── policy_gradient.py
 ├── practical_ml/
 │   └── deployment.py
+├── assistant_systems/
+│   └── tool_use.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -291,6 +304,11 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-The original roadmap is complete. Possible future extensions (not started): more challenging independent benchmarks, statistical robustness and calibration, deeper implementation experiments within explicit resource limits, or authorized deployment integration.
+The original 44-lesson roadmap is complete. Phase 2 extends the learning path
+from language models to local conversational assistants: tool use, context and
+memory, voice, planning, delegation, evaluation and a bounded capstone.
+[Track Phase 2](https://github.com/jhodges0845/AI_Learning/issues/42) and
+[its next milestone: context, compaction and memory](https://github.com/jhodges0845/AI_Learning/issues/44).
+The project remains CPU-friendly and does not claim production readiness.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
