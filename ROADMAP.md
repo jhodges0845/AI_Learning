@@ -83,7 +83,7 @@ assistant. The sequence is a dependency plan, not a historical timeline.
 See [the Phase 2 tracking issue](https://github.com/jhodges0845/AI_Learning/issues/42).
 
 - [x] Instruction following and structured tool use ([#43](https://github.com/jhodges0845/AI_Learning/issues/43)).
-- [ ] Conversation context, compaction and memory ([#44](https://github.com/jhodges0845/AI_Learning/issues/44)).
+- [x] Conversation context, compaction and memory ([#44](https://github.com/jhodges0845/AI_Learning/issues/44)).
 - [ ] Speech recognition and streaming audio input ([#45](https://github.com/jhodges0845/AI_Learning/issues/45)).
 - [ ] Speech synthesis, voice dialogue and interruption ([#46](https://github.com/jhodges0845/AI_Learning/issues/46)).
 - [ ] Single-agent planning, execution and recovery ([#47](https://github.com/jhodges0845/AI_Learning/issues/47)).
