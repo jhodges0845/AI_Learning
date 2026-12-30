@@ -67,6 +67,7 @@ and visualizations.
 | Conversation context, compaction and memory | [46 — Conversation memory](notebooks/46_conversation_memory.ipynb) | [Python module](assistant_systems/conversation.py) |
 | Speech recognition and streaming input | [47 — Speech input](notebooks/47_speech_input.ipynb) | [Python module](assistant_systems/speech_input.py) |
 | Speech synthesis, dialogue and interruption | [48 — Speech output](notebooks/48_speech_output.ipynb) | [Python module](assistant_systems/speech_output.py) |
+| Single-agent planning and recovery | [49 — Agent loop](notebooks/49_agent_loop.ipynb) | [Python module](assistant_systems/agent_loop.py) |
 
 Lesson 45 uses a small learned intent classifier and a keyword baseline with
 a deterministic allowlisted sandbox dispatcher. It illustrates the difference
@@ -93,6 +94,13 @@ rejection and barge-in. Both simulated playback strategies pass 32/32 fixed
 timing cases; mean first output is 35 ms streaming versus 122.5 ms buffered,
 with at most 9 ms simulated cancellation dispatch. These are scheduler
 measurements, not real device or speech-quality results.
+
+Lesson 49 compares fixed, reactive and planner/executor policies in a local
+simulated inventory sandbox with explicit permission, idempotent actions,
+checkpoints, retries and cancellation. Both retry policies satisfy 48/48
+fixed cases versus 32/48 for the fixed workflow; planned execution uses 76
+tool calls versus 88 for reactive. These are deterministic test outcomes,
+not general LLM-agent accuracy or production safety guarantees.
 
 ## Learning Roadmap
 
@@ -195,7 +203,8 @@ AI_Learning/
 │   ├── tool_use.py
 │   ├── conversation.py
 │   ├── speech_input.py
-│   └── speech_output.py
+│   ├── speech_output.py
+│   └── agent_loop.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -335,7 +344,7 @@ The original 44-lesson roadmap is complete. Phase 2 extends the learning path
 from language models to local conversational assistants: tool use, context and
 memory, voice, planning, delegation, evaluation and a bounded capstone.
 [Track Phase 2](https://github.com/jhodges0845/AI_Learning/issues/42) and
-[its next milestone: single-agent planning and recovery](https://github.com/jhodges0845/AI_Learning/issues/47).
+[its next milestone: multi-agent coordination](https://github.com/jhodges0845/AI_Learning/issues/48).
 The project remains CPU-friendly and does not claim production readiness.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
