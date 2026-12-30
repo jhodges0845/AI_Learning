@@ -68,6 +68,7 @@ and visualizations.
 | Speech recognition and streaming input | [47 — Speech input](notebooks/47_speech_input.ipynb) | [Python module](assistant_systems/speech_input.py) |
 | Speech synthesis, dialogue and interruption | [48 — Speech output](notebooks/48_speech_output.ipynb) | [Python module](assistant_systems/speech_output.py) |
 | Single-agent planning and recovery | [49 — Agent loop](notebooks/49_agent_loop.ipynb) | [Python module](assistant_systems/agent_loop.py) |
+| Multi-agent coordination | [50 — Multi-agent delegation](notebooks/50_multi_agent.ipynb) | [Python module](assistant_systems/multi_agent.py) |
 
 Lesson 45 uses a small learned intent classifier and a keyword baseline with
 a deterministic allowlisted sandbox dispatcher. It illustrates the difference
@@ -101,6 +102,14 @@ checkpoints, retries and cancellation. Both retry policies satisfy 48/48
 fixed cases versus 32/48 for the fixed workflow; planned execution uses 76
 tool calls versus 88 for reactive. These are deterministic test outcomes,
 not general LLM-agent accuracy or production safety guarantees.
+
+Lesson 50 uses a deterministic coordinator/worker simulation with task dependencies,
+attenuated delegation, typed handoffs, provenance, retries, conflict detection
+and virtual-time scheduling. Reviewed parallel execution satisfies 36/36
+fixed scenarios versus 24/36 for the unreviewed policies, at extra job cost.
+Normal-case virtual times are 12 (single), 6 (specialist sequential), 4
+(specialist parallel) and 6 (reviewed parallel) ticks. These fixed simulated
+results do not measure real agent intelligence or throughput.
 
 ## Learning Roadmap
 
@@ -204,7 +213,8 @@ AI_Learning/
 │   ├── conversation.py
 │   ├── speech_input.py
 │   ├── speech_output.py
-│   └── agent_loop.py
+│   ├── agent_loop.py
+│   └── multi_agent.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -344,7 +354,7 @@ The original 44-lesson roadmap is complete. Phase 2 extends the learning path
 from language models to local conversational assistants: tool use, context and
 memory, voice, planning, delegation, evaluation and a bounded capstone.
 [Track Phase 2](https://github.com/jhodges0845/AI_Learning/issues/42) and
-[its next milestone: multi-agent coordination](https://github.com/jhodges0845/AI_Learning/issues/48).
+[its next milestone: assistant evaluation, privacy and safety](https://github.com/jhodges0845/AI_Learning/issues/49).
 The project remains CPU-friendly and does not claim production readiness.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
