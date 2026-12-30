@@ -70,6 +70,7 @@ and visualizations.
 | Single-agent planning and recovery | [49 — Agent loop](notebooks/49_agent_loop.ipynb) | [Python module](assistant_systems/agent_loop.py) |
 | Multi-agent coordination | [50 — Multi-agent delegation](notebooks/50_multi_agent.ipynb) | [Python module](assistant_systems/multi_agent.py) |
 | Assistant evaluation and safety | [51 — Assistant evaluation](notebooks/51_assistant_evaluation.ipynb) | [Python module](assistant_systems/assistant_evaluation.py) |
+| Local assistant capstone | [52 — Local assistant](notebooks/52_local_assistant.ipynb) | [Python module](assistant_systems/local_assistant.py) |
 
 Lesson 45 uses a small learned intent classifier and a keyword baseline with
 a deterministic allowlisted sandbox dispatcher. It illustrates the difference
@@ -118,6 +119,16 @@ On 147 deliberate synthetic defect probes, status-only flags 21, output-only
 84, and the full output/trace/budget contract 147. All accept 42 benign
 probes. These are known mutation detection results, not general safety
 or assistant accuracy; trace metadata is allowlisted and bounded.
+
+Lesson 52 composes the actual educational components into a bounded local
+text-command session, with optional read-only synthetic diagnostic audio,
+explicit corrected memory, grounded retrieval, tool consent, bounded agent
+and reviewed worker execution, interruption and metadata-only progress.
+On 18 fixed scripts (61 turns) it matches 60/61 turns and 17/18 scripts.
+The text reference is 3/3 and diagnostic read-only commands 8/9; the known
+miss safely abstains. These are controlled fixture outcomes, not general
+assistant or speech accuracy. No external actions, real voice recordings,
+services or additional dependencies are required.
 
 ## Learning Roadmap
 
@@ -223,7 +234,8 @@ AI_Learning/
 │   ├── speech_output.py
 │   ├── agent_loop.py
 │   ├── multi_agent.py
-│   └── assistant_evaluation.py
+│   ├── assistant_evaluation.py
+│   └── local_assistant.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -359,11 +371,11 @@ This repository is intentionally iterative. New algorithms will be added as I wo
 
 ## Next Milestones
 
-The original 44-lesson roadmap is complete. Phase 2 extends the learning path
-from language models to local conversational assistants: tool use, context and
-memory, voice, planning, delegation, evaluation and a bounded capstone.
-[Track Phase 2](https://github.com/jhodges0845/AI_Learning/issues/42) and
-[its next milestone: integrated local voice-enabled assistant](https://github.com/jhodges0845/AI_Learning/issues/50).
+The original 44-lesson roadmap and all eight Phase 2 educational milestones
+are covered by 52 runnable notebooks. The [Phase 2 tracking issue](https://github.com/jhodges0845/AI_Learning/issues/42)
+and [capstone](https://github.com/jhodges0845/AI_Learning/issues/50) describe the original scope.
+Further work can deepen independent evaluation and integrate appropriately
+licensed local models or real device adapters under separate requirements.
 The project remains CPU-friendly and does not claim production readiness.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
