@@ -86,7 +86,7 @@ See [the Phase 2 tracking issue](https://github.com/jhodges0845/AI_Learning/issu
 - [x] Conversation context, compaction and memory ([#44](https://github.com/jhodges0845/AI_Learning/issues/44)).
 - [x] Speech recognition and streaming audio input ([#45](https://github.com/jhodges0845/AI_Learning/issues/45)).
 - [x] Speech synthesis, voice dialogue and interruption ([#46](https://github.com/jhodges0845/AI_Learning/issues/46)).
-- [ ] Single-agent planning, execution and recovery ([#47](https://github.com/jhodges0845/AI_Learning/issues/47)).
+- [x] Single-agent planning, execution and recovery ([#47](https://github.com/jhodges0845/AI_Learning/issues/47)).
 - [ ] Multi-agent delegation and orchestration ([#48](https://github.com/jhodges0845/AI_Learning/issues/48)).
 - [ ] Assistant evaluation, privacy, safety and observability ([#49](https://github.com/jhodges0845/AI_Learning/issues/49)).
 - [ ] Integrated local voice-enabled conversational assistant ([#50](https://github.com/jhodges0845/AI_Learning/issues/50)).
