@@ -64,11 +64,19 @@ and visualizations.
 | Lesson | Notebook | Implementation |
 | --- | --- | --- |
 | Instruction following and structured tool use | [45 — Instruction routing and tool use](notebooks/45_instruction_tool_use.ipynb) | [Python module](assistant_systems/tool_use.py) |
+| Conversation context, compaction and memory | [46 — Conversation memory](notebooks/46_conversation_memory.ipynb) | [Python module](assistant_systems/conversation.py) |
 
 Lesson 45 uses a small learned intent classifier and a keyword baseline with
 a deterministic allowlisted sandbox dispatcher. It illustrates the difference
 between supervised routing, structured arguments, validation, confirmation and
 grounded results; it does not train a general-purpose instruction-following LLM.
+
+Lesson 46 compares a sliding window with explicit structured memory and lexical
+retrieval under a toy-token budget. On eight scripted dialogues at 220 units,
+exact current-fact recall is 0/8 versus 6/8, with two paraphrase misses and
+52.9% retrieval precision for compaction. These measure context selection,
+not LLM answer accuracy. The lab demonstrates corrections, provenance, isolated
+sessions, and explicit source deletion; it does not promise semantic redaction.
 
 ## Learning Roadmap
 
@@ -168,7 +176,8 @@ AI_Learning/
 ├── practical_ml/
 │   └── deployment.py
 ├── assistant_systems/
-│   └── tool_use.py
+│   ├── tool_use.py
+│   └── conversation.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -308,7 +317,7 @@ The original 44-lesson roadmap is complete. Phase 2 extends the learning path
 from language models to local conversational assistants: tool use, context and
 memory, voice, planning, delegation, evaluation and a bounded capstone.
 [Track Phase 2](https://github.com/jhodges0845/AI_Learning/issues/42) and
-[its next milestone: context, compaction and memory](https://github.com/jhodges0845/AI_Learning/issues/44).
+[its next milestone: speech recognition and streaming input](https://github.com/jhodges0845/AI_Learning/issues/45).
 The project remains CPU-friendly and does not claim production readiness.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
