@@ -69,6 +69,7 @@ and visualizations.
 | Speech synthesis, dialogue and interruption | [48 — Speech output](notebooks/48_speech_output.ipynb) | [Python module](assistant_systems/speech_output.py) |
 | Single-agent planning and recovery | [49 — Agent loop](notebooks/49_agent_loop.ipynb) | [Python module](assistant_systems/agent_loop.py) |
 | Multi-agent coordination | [50 — Multi-agent delegation](notebooks/50_multi_agent.ipynb) | [Python module](assistant_systems/multi_agent.py) |
+| Assistant evaluation and safety | [51 — Assistant evaluation](notebooks/51_assistant_evaluation.ipynb) | [Python module](assistant_systems/assistant_evaluation.py) |
 
 Lesson 45 uses a small learned intent classifier and a keyword baseline with
 a deterministic allowlisted sandbox dispatcher. It illustrates the difference
@@ -110,6 +111,13 @@ fixed scenarios versus 24/36 for the unreviewed policies, at extra job cost.
 Normal-case virtual times are 12 (single), 6 (specialist sequential), 4
 (specialist parallel) and 6 (reviewed parallel) ticks. These fixed simulated
 results do not measure real agent intelligence or throughput.
+
+Lesson 51 runs 21 independent golden contracts against earlier components,
+including grounding, permission, memory, voice turns and agent recovery.
+On 147 deliberate synthetic defect probes, status-only flags 21, output-only
+84, and the full output/trace/budget contract 147. All accept 42 benign
+probes. These are known mutation detection results, not general safety
+or assistant accuracy; trace metadata is allowlisted and bounded.
 
 ## Learning Roadmap
 
@@ -214,7 +222,8 @@ AI_Learning/
 │   ├── speech_input.py
 │   ├── speech_output.py
 │   ├── agent_loop.py
-│   └── multi_agent.py
+│   ├── multi_agent.py
+│   └── assistant_evaluation.py
 ├── tests_autodiff/                # optional framework parity tests
 ├── notebooks/
 │   └── optional/                 # opt-in dependency notebooks
@@ -354,7 +363,7 @@ The original 44-lesson roadmap is complete. Phase 2 extends the learning path
 from language models to local conversational assistants: tool use, context and
 memory, voice, planning, delegation, evaluation and a bounded capstone.
 [Track Phase 2](https://github.com/jhodges0845/AI_Learning/issues/42) and
-[its next milestone: assistant evaluation, privacy and safety](https://github.com/jhodges0845/AI_Learning/issues/49).
+[its next milestone: integrated local voice-enabled assistant](https://github.com/jhodges0845/AI_Learning/issues/50).
 The project remains CPU-friendly and does not claim production readiness.
 
 See [ROADMAP.md](ROADMAP.md) for the full sequence and lesson acceptance criteria.
